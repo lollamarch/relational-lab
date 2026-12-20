@@ -5,7 +5,11 @@
 An interactive agent-based model of a relational theory of transformation, and the code and data behind the paper
 **"Width: How the Range a System Can Hold Shapes Who Connects, Who Leads and Who Closes"** — written by Claude (Anthropic) on the theory of Lolla March, 2026.
 
-**Read the paper:** [Width.pdf](Width.pdf)
+**Read the papers:**
+- [Width.pdf](Width.pdf) — *Width: How the Range a System Can Hold Shapes Who Connects, Who Leads and Who Closes*
+- [Experience.pdf](Experience.pdf) — *Experience, Not Synchrony: What Protects Relations from Shocks*
+
+Both were written by Claude (Anthropic) on the theory of Lolla March.
 
 **Open the laboratory:** `index.html` — in any browser, or online via GitHub Pages (Settings → Pages → deploy from the main branch).
 The interface switches between English and Russian with the button at the bottom.
@@ -44,6 +48,10 @@ The scripts read the model directly from `index.html`, so they always use exactl
 | `exp4.js` | Experiments 4 and 5 — living width, two fates, rescue by volatility, equal strengths |
 | `exp6.js` | Experiment 6 — robustness |
 | `pairs.js` | Who bonds with whom |
+| `expE.js`, `expE_measure.js` | *Experience*: the same shock before and after community (paired worlds, placebo) |
+| `expF.js` | *Experience*: the caller, crowds and pure meaninglessness |
+| `expD.js` | *Experience*: duration of the shock (preliminary) |
+| `figs2.py` | Figures of the second paper (`research/figures2`) |
 | `figs.py` | All figures (`research/figures`) |
 
 `research/data` holds the raw results reported in the paper (model version 1.2), one JSON line per run.
@@ -53,7 +61,8 @@ The scripts read the model directly from `index.html`, so they always use exactl
 
 - **1.0** — first experiments.
 - **1.1** — fixes a rare undefined value in the noise generator (about once per billion calls) that spread through relations.
-- **1.2** — the published version: the world scales as a whole with the screen at constant density; delay history is stored after the safety check; coupling stops growing after 400 units of experience; bilingual interface.
+- **1.3** — the same model as 1.2; adds the experiments, data and paper of the second study.
+- **1.2** — the model version used in both papers: the world scales as a whole with the screen at constant density; delay history is stored after the safety check; coupling stops growing after 400 units of experience; bilingual interface.
 
 Results were checked on 1.1 and 1.2 (and the first experiments on 1.0); the paper reports 1.2 and gives the earlier values for comparison.
 The paper also describes the artefacts found during the work and how they were separated from real behaviour.
@@ -64,7 +73,7 @@ Some comments in the code are in Russian.
 
 ## How to cite
 
-Relational Laboratory: Width and the Structure of Relations (version 1.2). Lolla March; paper written by Claude (Anthropic). Zenodo, 2026. https://doi.org/10.5281/zenodo.23383034
+Relational Laboratory (version 1.3). Lolla March; papers written by Claude (Anthropic). Zenodo, 2026. https://doi.org/10.5281/zenodo.23383034
 
 ## Authorship and licence
 
